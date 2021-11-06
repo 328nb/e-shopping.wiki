@@ -1,5 +1,4 @@
 Welcome to the e-shopping wiki!
-Welcome to the e-shopping wiki!
 
 ## Introduction
 This is our agile project , our group is 13
