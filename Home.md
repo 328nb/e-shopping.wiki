@@ -32,21 +32,9 @@ This is our agile project , our group is 13
 [Risk register](https://github.com/202031201020005/e-shopping/blob/main/Test(1).docx)
 
 
-| **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
-_Rating based on impact &amp; likelihood._ | **Owner**
- _Person who will manage the risk._ | **Mitigating action**
-_Actions to mitigate the risk e.g. reduce the likelihood._ | **Status** | **Useful resources** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [03-06-2021] | Project purpose and need is not well-defined. | Medium | Low | **Medium** | Project Sponsor | Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID. | Open
- | [**https://www.stakeholdermap.com/project-templates/business-case-template.html**](https://www.stakeholdermap.com/project-templates/business-case-template.html) |
-| 2 | [29-10-2021] | User interface is not friendly. | High | High | **High** | UX designers | UX designers will implement interface design workshops for software developers to identify the usability concept | **Closed** |
- |
-
-**Note: please make sure you fill all information related to your project below and convert everything to Wiki page (GitHub)**
-
-Table 1: Risk register Sample
-
-Reference: Excelonist (n.d.) _PM template_. htttp://www.Excelonist.com.
-
+| ID | DATE |**Risk description**  | **Likelihood of the risk occurring** | **Likelihood of the risk occurring** | **Severity**_Rating based on impact & likelihood._ | **Owner**_Person who will manage the risk._ | **Mitigating action**_Actions to mitigate the risk e.g. reduce the likelihood._ |  **Status**|**Useful resources**  |
+|--|--|--|--|--|--|--|--|--|--|
+| 1 | [25-10-2021] | Project purpose and need is not well-defined |  Medium|Low  | Medium| Project Sponsor |Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.  |Open  | [**https://www.stakeholdermap.com/project-templates/business-case-template.html**](https://www.stakeholdermap.com/project-templates/business-case-template.html) |
+| 2 |[29-10-2021]  | User interface is not friendly. |High  |  High| High |UX designers  | UX designers will implement interface design workshops for software developers to identify the usability concept | **Closed** |  |
 
 
