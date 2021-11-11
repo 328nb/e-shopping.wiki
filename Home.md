@@ -40,5 +40,6 @@ This is our agile project , our group is 13
 |--|--|--|--|--|--|--|--|--|--|
 | 1 | [25-10-2021] | Project purpose and need is not well-defined |  Medium|Low  | Medium| Project Sponsor |Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.  |Open  | [**https://www.stakeholdermap.com/project-templates/business-case-template.html**](https://www.stakeholdermap.com/project-templates/business-case-template.html) |
 | 2 |[29-10-2021]  | User interface is not friendly. |High  |  High| High |UX designers  | UX designers will implement interface design workshops for software developers to identify the usability concept | **Closed** |  |
-
+|3|[01-11-2021]|Unable to connect to external network|High|Low|Medium|Safety Officer|It’s easier to log in when there are fewer people|**Closed**||
+|4|[11-11-2021]|Copyright issues, site content do not violate copyright management, do not reproduce unauthorized articles|Medium|Medium|High|Project Manager|Add the author’s source to the article, and discuss the copyright issue with your contact|Closed||
 
