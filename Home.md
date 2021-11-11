@@ -11,7 +11,7 @@ This is our agile project , our group is 13
 
 
 ## Persona
-
+Shirley[Shirley](https://github.com/328nb/e-shopping/blob/4eb02d41fa80f5db88216f1f658677ce094dc579/shirley.docx)
 
 ## Resource list
 
