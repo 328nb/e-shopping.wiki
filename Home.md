@@ -7,7 +7,8 @@ This is our agile project , our group is 13
 * Shirley
 * Joyce
 
-## Stakeholder register[Stakeholder register](https://github.com/328nb/e-shopping/blob/adc2330dc3274e5247272f353b8a522772d14288/Stakeholder%20register%20sample.docx)
+## Stakeholder register
+[Stakeholder register](https://github.com/328nb/e-shopping/blob/adc2330dc3274e5247272f353b8a522772d14288/Stakeholder%20register%20sample.docx)
 
 
 ## Persona
