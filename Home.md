@@ -21,7 +21,7 @@ This is our agile project , our group is 13
 |Task|Description            |
 |1.0 Planning       |Team member meeting   |2 hours x 50$          |100$           |
 
-#Meeting reports
+## Meeting reports
 
 # Gantt chart
 [Gant chart](https://ufile.io/0awrecgv)
