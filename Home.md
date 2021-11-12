@@ -21,6 +21,7 @@ This is our agile project , our group is 13
 
 ## Meeting reports
 [Meeting reports 1](https://github.com/328nb/e-shopping/blob/eb3d18aeabd63ac7a4afa15fec3e918c075ddf54/Group%20Meeting%20Report%20template%20(1).docx)
+[Meeting reports 2](https://github.com/328nb/e-shopping/blob/28347e020407c5f0dd074e3757279c0c571a71d5/Meeting%20Report%202.docx)
 [Meeting report 3](https://github.com/328nb/e-shopping/blob/master/Group%20Meeting%20Report%20template%20iteration3.docx)
 # Gantt chart
 [Gant chart](https://ufile.io/0awrecgv)
