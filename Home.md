@@ -20,8 +20,8 @@ This is our agile project , our group is 13
 [Resource list](https://github.com/328nb/e-shopping/blob/58cb86ec2656ab514e958654883ed9b7e6fd618f/resource_needs.docx)
 
 ## Meeting reports
-[Meeting reports](https://github.com/328nb/e-shopping/blob/eb3d18aeabd63ac7a4afa15fec3e918c075ddf54/Group%20Meeting%20Report%20template%20(1).docx)
-
+[Meeting reports 1](https://github.com/328nb/e-shopping/blob/eb3d18aeabd63ac7a4afa15fec3e918c075ddf54/Group%20Meeting%20Report%20template%20(1).docx)
+[Meeting report 3](https://github.com/328nb/e-shopping/blob/master/Group%20Meeting%20Report%20template%20iteration3.docx)
 # Gantt chart
 [Gant chart](https://ufile.io/0awrecgv)
 
