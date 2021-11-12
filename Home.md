@@ -17,12 +17,7 @@ This is our agile project , our group is 13
 [Dolly](https://github.com/328nb/e-shopping/blob/72030ee0810c7a975f2b8432d52a498a77274233/PERSONA%20TEMPLATE.docx)
 
 ## Resource list
-
-
-|Deliverables         |Resource name         |Amount of resources      | cost |
-|--|--|--|--|
-|Task|Description            |
-|1.0 Planning       |Team member meeting   |2 hours x 50$          |100$           |
+[Resource list](https://github.com/328nb/e-shopping/blob/58cb86ec2656ab514e958654883ed9b7e6fd618f/resource_needs.docx)
 
 ## Meeting reports
 [Meeting reports](https://github.com/328nb/e-shopping/blob/eb3d18aeabd63ac7a4afa15fec3e918c075ddf54/Group%20Meeting%20Report%20template%20(1).docx)
