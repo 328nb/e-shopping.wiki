@@ -20,8 +20,7 @@ This is our agile project , our group is 13
 [Mike](https://github.com/328nb/e-shopping/blob/cabe51fe8d2fb2816976f92d94c5ef3cc909a0ad/PERSONA%20TEMPLATE.docx)
 
 ## Resource list
-[Resource list](https://github.com/328nb/e-shopping/blob/58cb86ec2656ab514e958654883ed9b7e6fd618f/resource_needs.docx)
-
+![微信图片_20211113143316.png](https://i.loli.net/2021/11/13/DYyvp3Ir4em7q9P.png)
 ## Meeting reports
 [Meeting reports 1](https://github.com/328nb/e-shopping/blob/eb3d18aeabd63ac7a4afa15fec3e918c075ddf54/Group%20Meeting%20Report%20template%20(1).docx)
 [Meeting reports 2](https://github.com/328nb/e-shopping/blob/28347e020407c5f0dd074e3757279c0c571a71d5/Meeting%20Report%202.docx)
