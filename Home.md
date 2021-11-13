@@ -16,7 +16,7 @@ This is our agile project , our group is 13
 [Yuki](https://github.com/328nb/e-shopping/blob/2b78bc5d69d151c3e50c6a6142d332d5b687e2a8/PERSONA%20TEMPLATE.docx)
 [Dolly](https://github.com/328nb/e-shopping/blob/72030ee0810c7a975f2b8432d52a498a77274233/PERSONA%20TEMPLATE.docx)
 ![微信图片_20211113144449.png](https://i.loli.net/2021/11/13/zJxmFTpEA2gyBHr.png)
-[chars](https://github.com/328nb/e-shopping/blob/master/PERSONA%20TEMPLATE%20(4).docx)
+![微信图片_20211113145033.png](https://i.loli.net/2021/11/13/zclNVyS2LH4WQXC.png)
 ![微信图片_20211113143819.png](https://i.loli.net/2021/11/13/yXvIhan8tsjqMwP.png)
 
 ## Resource list
