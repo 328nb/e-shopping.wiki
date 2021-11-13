@@ -18,6 +18,7 @@ This is our agile project , our group is 13
 [Christina](https://github.com/328nb/e-shopping/blob/master/PERSONA%20TEMPLATE%20(1).docx)
 [chars](https://github.com/328nb/e-shopping/blob/master/PERSONA%20TEMPLATE%20(4).docx)
 [Mike](https://github.com/328nb/e-shopping/blob/cabe51fe8d2fb2816976f92d94c5ef3cc909a0ad/PERSONA%20TEMPLATE.docx)
+
 ## Resource list
 [Resource list](https://github.com/328nb/e-shopping/blob/58cb86ec2656ab514e958654883ed9b7e6fd618f/resource_needs.docx)
 
