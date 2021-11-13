@@ -27,7 +27,7 @@ This is our agile project , our group is 13
 [Meeting reports 2](https://github.com/328nb/e-shopping/blob/28347e020407c5f0dd074e3757279c0c571a71d5/Meeting%20Report%202.docx)
 [Meeting report 3](https://github.com/328nb/e-shopping/blob/master/Group%20Meeting%20Report%20template%20iteration3.docx)
 # User Acceptance Testing
-[User Acceptance Testing](![](https://obohe.com/i/2021/11/13/n6psdb.png))
+![10cdb59a25095794f84e7a04fc3b3a8.png](https://i.loli.net/2021/11/13/M2cx84Nb1hkRZv9.png)
 
 # Gantt chart
 [Gant chart](https://ufile.io/0awrecgv)
